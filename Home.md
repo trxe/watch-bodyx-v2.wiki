@@ -1,1 +1,1 @@
-Welcome to the watch-bodyx-v2 wiki!
+Welcome to the BODYX Theatre wiki!
